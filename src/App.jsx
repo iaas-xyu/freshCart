@@ -7,7 +7,7 @@ import Footer from "./components/layout/footer";
 import Home from "../pages/home";
 import Shop from "../pages/shop";
 import About from "../pages/about";
-import Service from "../pages/service";
+import Service from "../pages/servicePage/service";
 import Contact from "../pages/contact";
 import DetailProduct from "../pages/detailProduct";
 import Halaman404 from "../pages/Halaman404";
