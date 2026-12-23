@@ -40,11 +40,11 @@ function Service() {
       </section>
 
       {/* Section “What We Offer”kalo  */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4 pt-5 text-xs md:text-md">
-        <Card className="group bg-[#f6fff1] transition-all duration-300 hover:scale-105">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-4 pt-5 text-xs md:text-md overflow-visible">
+        <Card className="group relative bg-[#f6fff1] transition-all duration-300 hover:scale-105 hover:z-20">
           <div className="flex flex-col gap-2 items-center text-center h-full">
             <img
-              src="/serviceImage/delivery.png"
+              src={`${import.meta.env.BASE_URL}serviceImage/delivery.png`}
               alt="Delivery Service"
               className="h-19 lg:h-25 w-19 lg:w-25 object-contain bg-[#d9f0cd] p-4 rounded-full transition-transform duration-700 ease-in-out group-hover:[transform:rotateY(360deg)]"
             />
@@ -55,11 +55,11 @@ function Service() {
             </p>
           </div>
         </Card>
-        <Card className="group bg-[#fcf9e4] transition-all duration-300 hover:scale-105">
+        <Card className="group relative bg-[#fcf9e4] transition-all duration-300 hover:scale-105 hover:z-20">
           <div className="flex flex-col gap-2 items-center text-center h-full">
             <img
               src={`${import.meta.env.BASE_URL}serviceImage/leaf.png`}
-              alt="Delivery Service"
+              alt="Leaf"
               className="h-19 lg:h-25 w-19 lg:w-25 object-contain bg-[#fff395] p-4 rounded-full transition-transform duration-700 ease-in-out group-hover:[transform:rotateY(360deg)]"
             />
             <p className="font-semibold">Fresh Product</p>
@@ -69,11 +69,11 @@ function Service() {
             </p>
           </div>
         </Card>
-        <Card className="group bg-[#f6fff1] transition-all duration-300 hover:scale-105">
+        <Card className="group relative bg-[#f6fff1] transition-all duration-300 hover:scale-105 hover:z-20">
           <div className="flex flex-col gap-2 items-center text-center h-full">
             <img
               src={`${import.meta.env.BASE_URL}serviceImage/shoping-bag.png`}
-              alt="Delivery Service"
+              alt="Shoping"
               className="h-19 lg:h-25 w-19 lg:w-25 object-contain bg-[#d9f0cd] p-4 rounded-full transition-transform duration-700 ease-in-out group-hover:[transform:rotateY(360deg)]"
             />
             <p className="font-semibold">Easy Online Shopping</p>
@@ -83,11 +83,11 @@ function Service() {
             </p>
           </div>
         </Card>
-        <Card className="group bg-[#fcf9e4] transition-all duration-300 hover:scale-105">
+        <Card className="group relative bg-[#fcf9e4] transition-all duration-300 hover:scale-105 hover:z-20">
           <div className="flex flex-col gap-2 items-center text-center h-full">
             <img
               src={`${import.meta.env.BASE_URL}serviceImage/cs.png`}
-              alt="Delivery Service"
+              alt="Customer Service"
               className="h-19 lg:h-25 w-19 lg:w-25 object-contain bg-[#fff395] p-4 rounded-full transition-transform duration-700 ease-in-out group-hover:[transform:rotateY(360deg)]"
             />
             <p className="font-semibold">Customer Support</p>
@@ -103,7 +103,7 @@ function Service() {
       <div className="pt-5">
         <div className="relative z-10 px-6 text-center">
           <img
-            src="/serviceImage/leaf-divider.png"
+            src={`${import.meta.env.BASE_URL}serviceImage/leaf-divider.png`}
             alt=""
             className="w-35 mx-auto"
           />
