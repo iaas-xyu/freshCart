@@ -5,10 +5,10 @@ function Service() {
     <>
       {/* jombotron */}
       <section className="relative">
-        <div className="relative h-70 lg:h-100 w-full bg-[url('/serviceImage/banner_services.jpeg')] bg-cover bg-center bg-no-repeat rounded-xl">
+        <div className="relative h-70 lg:h-100 w-full bg-cover bg-center bg-no-repeat rounded-xl" style={{backgroundImage: `url(${import.meta.env.BASE_URL}serviceImage/banner_services.jpeg)`}}>
           <div className="grid gap-3 pt-10 ps-10 w-[70%] md:w-[50%]">
             <div className="flex gap-1 items-center bg-[#b9e0a4] w-fit px-3 py-1 rounded-full">
-              <img src="/serviceImage/leaf.png" alt="" className="w-4 h-4" />
+              <img src={`${import.meta.env.BASE_URL}serviceImage/leaf.png`} alt="" className="w-4 h-4" />
               <p className="text-green-800  text-xs md:text-sm">Our Services</p>
             </div>
             <div className="text-md lg:text-3xl font-bold">
@@ -58,7 +58,7 @@ function Service() {
         <Card className="group bg-[#fcf9e4] transition-all duration-300 hover:scale-105">
           <div className="flex flex-col gap-2 items-center text-center h-full">
             <img
-              src="/serviceImage/leaf.png"
+              src={`${import.meta.env.BASE_URL}serviceImage/leaf.png`}
               alt="Delivery Service"
               className="h-19 lg:h-25 w-19 lg:w-25 object-contain bg-[#fff395] p-4 rounded-full transition-transform duration-700 ease-in-out group-hover:[transform:rotateY(360deg)]"
             />
@@ -72,7 +72,7 @@ function Service() {
         <Card className="group bg-[#f6fff1] transition-all duration-300 hover:scale-105">
           <div className="flex flex-col gap-2 items-center text-center h-full">
             <img
-              src="/serviceImage/shoping-bag.png"
+              src={`${import.meta.env.BASE_URL}serviceImage/shoping-bag.png`}
               alt="Delivery Service"
               className="h-19 lg:h-25 w-19 lg:w-25 object-contain bg-[#d9f0cd] p-4 rounded-full transition-transform duration-700 ease-in-out group-hover:[transform:rotateY(360deg)]"
             />
@@ -86,7 +86,7 @@ function Service() {
         <Card className="group bg-[#fcf9e4] transition-all duration-300 hover:scale-105">
           <div className="flex flex-col gap-2 items-center text-center h-full">
             <img
-              src="/serviceImage/cs.png"
+              src={`${import.meta.env.BASE_URL}serviceImage/cs.png`}
               alt="Delivery Service"
               className="h-19 lg:h-25 w-19 lg:w-25 object-contain bg-[#fff395] p-4 rounded-full transition-transform duration-700 ease-in-out group-hover:[transform:rotateY(360deg)]"
             />
@@ -152,11 +152,11 @@ function Service() {
 
       {/* Benefits Banner */}
       <div className="mt-6">
-        <img src="/serviceImage/choose-Frescart.png" alt="" />
+        <img src={`${import.meta.env.BASE_URL}serviceImage/choose-Frescart.png`} alt="" />
       </div>
 
       {/* CTA Banner */}
-      <div className="h-40 mt-1 p-7 bg-[url('/serviceImage/CTA-banner.png')] bg-cover bg-center bg-no-repeat rounded-2xl grid ">
+      <div style={{backgroundImage: `url(${import.meta.env.BASE_URL}serviceImage/CTA-banner.png)`}} className="h-40 mt-1 p-7 bg-cover bg-center bg-no-repeat rounded-2xl grid ">
         <p className="font-bold md:text-lg">Ready to Shop Fresh?</p>
         <p className="text-xs md:text-md">Discover fresh groceries and enjoy a better shopping experience with Fresh Cart.</p>
         <ButtonPillOrange children={"Explore Our Services > "} />
