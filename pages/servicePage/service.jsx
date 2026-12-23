@@ -114,7 +114,7 @@ function Service() {
         </div>
         <div className="grid grid-row-[1fr_auto_1fr_auto_1fr] md:grid-cols-[1fr_auto_1fr_auto_1fr] gap-2 mt-5 justify-items-center">
           <div className="">
-            <img src="/serviceImage/choose01.png" alt="" className="block w-[85%] mx-auto h-auto rounded-xl" />
+            <img src={`${import.meta.env.BASE_URL}serviceImage/choose01.png`} alt="" className="block w-[85%] mx-auto h-auto rounded-xl" />
             <div className="text-center grid gap-1">
               <p className="md:text-lg font-semibold">Choose Your Products</p>
               <p className="text-xs md:text-md text-gray-600">
@@ -124,10 +124,10 @@ function Service() {
             </div>
           </div>
           <div className="flex items-center justify-center rotate-90 md:rotate-0">
-            <img src="/serviceImage/arrow.png" alt="" className="w-[10%] md:w-10" />
+            <img src={`${import.meta.env.BASE_URL}serviceImage/arrow.png`} alt="" className="w-[10%] md:w-10" />
           </div>
           <div className="">
-            <img src="/serviceImage/order02.png" alt="" className="block w-[85%] mx-auto h-auto rounded-xl"/>
+            <img src={`${import.meta.env.BASE_URL}serviceImage/order02.png`} alt="" className="block w-[85%] mx-auto h-auto rounded-xl"/>
             <div className="text-center grid gap-1">
               <p className="md:text-lg font-semibold">Place Your Order</p>
               <p className="text-xs md:text-md text-gray-600">
@@ -136,10 +136,10 @@ function Service() {
             </div>
           </div>
           <div className="flex items-center justify-center rotate-90 md:rotate-0">
-            <img src="/serviceImage/arrow.png" alt="" className="w-[10%] md:w-10" />
+            <img src={`${import.meta.env.BASE_URL}serviceImage/arrow.png`} alt="" className="w-[10%] md:w-10" />
           </div>
           <div className="">
-            <img src="/serviceImage/receive03.png" alt="" className="block w-[85%] mx-auto h-auto rounded-xl" />
+            <img src={`${import.meta.env.BASE_URL}serviceImage/receive03.png`} alt="" className="block w-[85%] mx-auto h-auto rounded-xl" />
             <div className="text-center grid gap-1">
               <p className="md:text-lg font-semibold">Receive Your Groceries</p>
               <p className="text-xs md:text-md text-gray-600">
